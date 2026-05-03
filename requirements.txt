@@ -1,2 +1,7 @@
 pytest
 pytest-mock
+fastapi
+uvicorn
+pydantic
+httpx
+locust
